@@ -1,0 +1,119 @@
+<!-- <!DOCTYPE html>
+
+<html>
+
+<head>
+
+
+<title>Fake News Detector</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+    <h1>Fake News Detector</h1>
+
+    <form action="/predict" method="POST">
+
+        <textarea
+
+            name="news"
+
+            placeholder="Enter news text here..."
+
+            required
+
+        ></textarea>
+
+        <br>
+
+        <button type="submit">
+
+            Predict
+
+        </button>
+
+    </form>
+
+    {% if prediction_text %}
+
+    <h2>
+
+        Prediction: {{ prediction_text }}
+
+    </h2>
+
+    {% endif %}
+
+</div>
+
+
+</body>
+
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fake News Detector</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📰 Fake News Detector</h1>
+
+        <p class="subtitle">
+            Detect whether the news is Real or Fake using AI
+        </p>
+
+        <form action="/predict" method="POST">
+
+            <textarea
+                name="news"
+                placeholder="Enter news text here..."
+                required
+            ></textarea>
+
+            <br>
+
+            <button type="submit">
+                Predict News
+            </button>
+
+        </form>
+
+        {% if prediction_text %}
+
+        <div class="result">
+            Prediction: {{ prediction_text }}
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</body>
+
+</html>
+
